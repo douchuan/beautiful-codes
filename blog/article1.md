@@ -4,9 +4,9 @@
 ```
 loop:
 
-  coding agent 提供一组 tools
+  coding agent 提供一组 tools & skill
   
-  llm 编排工具调用
+  llm 思考, 编排工具调用
   
   coding agent 调用工具，获取结果并反馈给 llm
 
