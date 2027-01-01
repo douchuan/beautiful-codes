@@ -17,6 +17,11 @@
 ![DRY](assets/DRY.png)
 
 
+搜索 '批评'
+
+[session](./assets/rollout-2026-12-27T14-33-19-01a2b634-21b9-7860-9fd0-789b5393137a.jsonl)
+
+
 ## number 3
 
 UI 测试代码不容易写，常规做法是把业务逻辑独立出来，用监听方式更新 ui 状态
