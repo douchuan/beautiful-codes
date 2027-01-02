@@ -63,7 +63,7 @@ SUM:                          3041          59749          80011         875426
 
 产生 6 篇文档
 
-```
+```sh
 -rw-r--r--@ 1 staff    19K 12月 31 09:14 agent-management.md
 -rw-r--r--@ 1 staff    27K 12月 31 09:11 architecture-analysis.md
 -rw-r--r--@ 1 staff    11K 12月 31 09:17 communication-patterns.md
